@@ -1,10 +1,10 @@
-# 📈 Bank Marketing Term Deposit Prediction
+#  Bank Marketing Term Deposit Prediction
 
 This dashboard is part of a machine learning project focused on predicting whether a customer will subscribe to a term deposit based on historical banking data. It effectively combines classification modeling, feature insights, and visual storytelling to support business decisions in customer targeting.
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 - **Programming Language:** Python  
 - **Data Manipulation & Analysis:** Pandas, NumPy  
@@ -16,26 +16,26 @@ This dashboard is part of a machine learning project focused on predicting wheth
 
 ---
 
-## 📂 Data Source
+##  Data Source
 
 - **Kaggle:** [Bank Marketing Dataset](https://www.kaggle.com/code/janiobachmann/bank-marketing-campaign-opening-a-term-deposit/input)
 
 
 ---
 
-## 🎯 Business Problem
+##  Business Problem
 
 Predicting whether a customer will subscribe to a term deposit, helping banks run more targeted and cost-effective marketing campaigns.
 
 ---
 
-## 📊 Goal of the Dashboard
+##  Goal of the Dashboard
 
 The dashboard aims to visually communicate the performance of a machine learning model built to predict customer subscription to term deposits. It highlights key influencing factors such as job type, contact method, call duration, and month of contact, providing actionable insights for marketing teams. By combining predictive analytics with intuitive visuals, the dashboard supports data-driven decision-making for more effective and targeted banking campaigns.
 
 ---
 
-## 📌 Key Visuals and Insights
+##  Key Visuals and Insights
 
 - **Actual vs Predicted Chart**  
   - *Description:* Compares the model’s predictions against actual outcomes.  
@@ -67,7 +67,7 @@ The dashboard aims to visually communicate the performance of a machine learning
 
 ---
 
-## ✅ Results and Key Insights
+##  Results and Key Insights
 
 - The machine learning model achieved high accuracy, correctly predicting ~83% of "No" and ~89% of "Yes" subscriptions.
 - 47% of the 3,349 customers subscribed to a term deposit, indicating balanced target behavior.
